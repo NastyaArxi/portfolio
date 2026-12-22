@@ -539,6 +539,10 @@ h1, h2, h3, p, figure { margin: 0; }
 .case > .stack { gap: 16px; }
 .case .card { padding: 24px; border-radius: 16px; gap: 8px; }
 .browser { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+.academy__shots { display: grid; gap: 20px; }
+.academy__shots .browser img { display: block; width: 100%; height: auto; }
+.academy__note { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.academy__note svg { flex: none; color: var(--green-fg); }
 .browser__bar { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
 .browser__bar i { width: 10px; height: 10px; border-radius: 50%; background: #30363d; }
 .browser__bar .r { background: #FF6B6B; } .browser__bar .y { background: #F2C94C; } .browser__bar .g { background: #3fb950; }
